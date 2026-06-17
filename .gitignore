@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+output/
+smoke-output/
+batch-output-115/
+
+.DS_Store
